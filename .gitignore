@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+.env
+service_account.json
+state.json
+backend/waha/
+.waha/
+data/logs/
